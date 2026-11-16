@@ -12,7 +12,7 @@ const config: Config = {
   },
 
   url: 'https://gravity-connect.github.io',
-  baseUrl: '/gravity-partner-docs-public/',
+  baseUrl: '/',
   trailingSlash: false,
 
   organizationName: 'gravity-connect',
